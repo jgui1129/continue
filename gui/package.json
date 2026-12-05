@@ -23,7 +23,7 @@
     "@tiptap/suggestion": "^2.1.13",
     "@types/vscode-webview": "^1.57.1",
     "core": "file:../core",
-    "dompurify": "^3.0.6",
+    "dompurify": "^3.5.0",
     "downshift": "^7.6.0",
     "lodash": "^4.17.21",
     "minisearch": "^6.3.0",
